@@ -75,10 +75,10 @@ This package contains a MPEG player based on %{name}.
 %prep
 %setup -q
 
-%patch0 -p1 -b .libsupc++
-%patch1 -p1 -b .header
-%patch2 -p0 -b .format_not_a_string_literal_and_no_format_arguments
-%patch3 -p0 -b .link
+%patch 0 -p1 -b .libsupc++
+%patch 1 -p1 -b .header
+%patch 2 -p0 -b .format_not_a_string_literal_and_no_format_arguments
+%patch 3 -p0 -b .link
 
 touch NEWS AUTHORS ChangeLog
 cd acinclude
